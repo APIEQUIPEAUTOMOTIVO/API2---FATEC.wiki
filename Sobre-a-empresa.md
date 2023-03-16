@@ -1,3 +1,6 @@
+![](https://i.imgur.com/TuP6Q9f.png)
+
+
 **Dalli** é uma empresa fictícia criada pelo grupo, conforme solicitado pelos professores no Kick-Off do projeto.
 
 Atua na área de consultoria logística, desenvolvendo projetos conforme a demanda dos clientes. Incluindo análise, caracterização, modelangem e apresentação dos dados.
