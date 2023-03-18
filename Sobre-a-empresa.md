@@ -9,4 +9,4 @@ Atua na área de consultoria logística, desenvolvendo projetos conforme a deman
 
 **Visão:** Ser a empresa número 1 em consultoria logística na RM Vale, podendo expandir para o mercado nacional
 
-**Valores:** Trabalhados sempre com responsabilidade com os dados fornecidos pelas empresas, visado estar de acordo com o LGPD
+**Valores:** Trabalhados sempre com responsabilidade com os dados fornecidos pelas empresas, visando estar de acordo com o LGPD
