@@ -1,12 +1,10 @@
 ![](https://i.imgur.com/TuP6Q9f.png)
 
 
-**Dalli** é uma empresa fictícia criada pelo grupo, conforme solicitado pelos professores no Kick-Off do projeto.
+No Kick-Off do projeto, foi solicitado pelo grupo que a Dalli fosse criada como uma empresa fictícia. A Dalli atua na área de consultoria logística, desenvolvendo projetos personalizados de acordo com a demanda dos clientes. Isso inclui análise, caracterização, modelagem e apresentação de dados.
 
-Atua na área de consultoria logística, desenvolvendo projetos conforme a demanda dos clientes. Incluindo análise, caracterização, modelagem e apresentação dos dados.
+A missão da Dalli é oferecer soluções logísticas para empresas, utilizando análise de dados para otimizar custos e tempo.
 
-**Missão:** Oferecer soluções de logística para empresas, através de análise de dados, visando um melhor aproveitamento de custos e tempo.
+A visão da Dalli é se tornar a principal empresa de consultoria logística na região da RM Vale, com perspectivas de expandir para o mercado nacional.
 
-**Visão:** Ser a empresa número 1 em consultoria logística na RM Vale, podendo expandir para o mercado nacional
-
-**Valores:** Trabalhados sempre com responsabilidade com os dados fornecidos pelas empresas, visando estar de acordo com o LGPD
+Os valores da Dalli incluem trabalhar sempre com responsabilidade no tratamento dos dados fornecidos pelas empresas, em conformidade com a Lei Geral de Proteção de Dados (LGPD).
